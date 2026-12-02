@@ -1,289 +1,263 @@
 # -*- coding: utf-8 -*-
-"""Post copy for 2026-11-01 — underinsured motorist coverage: the number on your policy that matters most."""
+"""Post copy for 2026-12-02 — snow and ice on a New Jersey sidewalk: whose job was it?"""
 
-DATE = "2026-11-01"
+DATE = "2026-12-02"
 
-EN_SLUG = "underinsured-motorist-coverage-nj"
-ES_SLUG = "cobertura-motorista-con-seguro-insuficiente-nj"
+EN_SLUG = "snow-ice-sidewalk-liability-nj"
+ES_SLUG = "nieve-y-hielo-en-la-acera-nj"
 
-EN_TITLE = "Underinsured motorist coverage in NJ: the number that matters most"
-ES_TITLE = "Cobertura UIM en NJ: el número de su póliza que más importa"
+EN_TITLE = "Snow and ice on a New Jersey sidewalk: whose job was it?"
+ES_TITLE = "Nieve y hielo en la acera en Nueva Jersey: ¿de quién era la responsabilidad?"
 
-EN_DESC = ("If the driver who hit you carries too little insurance, your own underinsured motorist "
-           "coverage pays the gap. How New Jersey decides, and what can void it.")
-ES_DESC = ("Si el conductor que lo chocó tiene muy poco seguro, su propia cobertura para "
-           "motoristas con seguro insuficiente paga la diferencia. Cómo lo decide Nueva Jersey.")
+EN_DESC = ("Slipped on an icy New Jersey sidewalk? Who owes you a duty depends on commercial or "
+           "residential use, public or private walkway, and whether the storm had ended.")
+ES_DESC = ("¿Se resbaló en una acera con hielo en Nueva Jersey? Depende de si el uso es comercial "
+           "o residencial, si la acera es pública o privada y si la tormenta ya había terminado.")
 
-EN_LEAD = ("The other driver's insurance pays first. Yours pays what is left, up to your limit. "
-           "If you never looked at that limit, look at it before you need it.")
-ES_LEAD = ("El seguro del otro conductor paga primero. El suyo paga lo que falte, hasta su límite. "
-           "Si nunca miró ese límite, mírelo antes de necesitarlo.")
+EN_LEAD = ("Two neighbors, two icy sidewalks, two different answers. New Jersey law asks what the "
+           "property is used for, who controls the walkway, and whether the storm was over.")
+ES_LEAD = ("Dos vecinos, dos aceras con hielo, dos respuestas distintas. La ley de Nueva Jersey "
+           "pregunta para qué se usa la propiedad, quién controla la acera y si la tormenta había "
+           "terminado.")
 
-EN_BYLINE = "Published November 1, 2026 · Morris Starkman"
-ES_BYLINE = "Publicado el 1 de noviembre de 2026 · Morris Starkman"
+EN_BYLINE = "Published December 2, 2026 · Morris Starkman"
+ES_BYLINE = "Publicado el 2 de diciembre de 2026 · Morris Starkman"
 
-EN_CARD_DATE = "Nov 1, 2026"
-ES_CARD_DATE = "1 nov 2026"
+EN_CARD_DATE = "Dec 2, 2026"
+ES_CARD_DATE = "2 dic 2026"
 
 EN_MORE = [
-    ("What to do after a car accident in New Jersey",
-     "../what-to-do-after-a-car-accident-in-nj/index.html"),
+    ("Slip and fall in New Jersey: proving the owner had notice",
+     "../slip-and-fall-notice-nj/index.html"),
     ("How long do I have to file a claim in New Jersey?",
      "../how-long-do-i-have-to-file-nj/index.html"),
-    ("Limited vs. unlimited right to sue: which did you pick?",
-     "../nj-limited-vs-unlimited-right-to-sue/index.html"),
+    ("What to do after a car accident in New Jersey",
+     "../what-to-do-after-a-car-accident-in-nj/index.html"),
 ]
 
 ES_MORE = [
-    ("¿Qué hacer después de un accidente de carro en Nueva Jersey?",
-     "../que-hacer-despues-de-un-accidente/index.html"),
+    ("Resbalón y caída en Nueva Jersey: cómo probar que el dueño sabía",
+     "../resbalon-y-caida-aviso-nj/index.html"),
     ("¿Cuánto tiempo tengo para presentar un reclamo en Nueva Jersey?",
      "../cuanto-tiempo-tengo/index.html"),
-    ("¿Derecho limitado o ilimitado a demandar? Cuál eligió usted",
-     "../derecho-limitado-o-ilimitado-a-demandar/index.html"),
+    ("¿Qué hacer después de un accidente de carro en Nueva Jersey?",
+     "../que-hacer-despues-de-un-accidente/index.html"),
 ]
 
 CITATIONS = [
-    "https://pub.njleg.gov/Bills/2022/PL22/87_.HTM",
-    "https://nj.gov/dobi/autoplanner/frmuninsandundinschoice.htm",
-    "https://www.njcourts.gov/system/files/court-opinions/2018/a_87_16.pdf",
+    "https://www.njcourts.gov/sites/default/files/charges/5.20B.pdf",
+    "https://www.njcourts.gov/system/files/court-opinions/2015/a_95_13.pdf",
+    "https://www.njcourts.gov/system/files/court-opinions/2021/a_4_20.pdf",
+    "https://www.njcourts.gov/system/files/court-opinions/2024/a_43_22.pdf",
+    "https://www.njcourts.gov/system/files/court-opinions/2019/a2401-17.pdf",
 ]
 
 EN_BODY = """
-<h2>Find the underinsured number on your declarations page</h2>
-<p>Most people know their liability limits. Almost nobody knows the line below it:
-<strong>uninsured/underinsured motorist coverage</strong>, often written "UM/UIM." It pays you when
-someone else causes the crash and cannot cover what you lost. In a serious injury case, it is
-often the largest check available.</p>
-<p>New Jersey sets a floor. Under <strong>N.J.S.A. 17:28-1.1</strong>, a standard policy issued or
-renewed on or after January 1, 2026 must carry at least <strong>$35,000 per person and $70,000
-per accident</strong> for bodily injury. A basic policy is excepted from that requirement. That
-floor is thin. Plenty of hospital stays cost more.</p>
+<h2>Start with who owns the sidewalk and how it is used</h2>
+<p>New Jersey does not ask only whether the ice was there. It asks two questions first. Is the
+property commercial or residential? Is the walkway public or private? The answers decide whether
+anyone owed you a duty to clear it.</p>
 
-<h2>Know when a driver counts as underinsured</h2>
-<p>The statute gives a precise test. A vehicle is underinsured when the total liability limits
-available to the at-fault driver are "less than the applicable limits for underinsured motorist
-coverage" on <em>your</em> policy. The comparison is limit against limit. It is not your damages
-against their policy.</p>
-<p>Two consequences follow:</p>
+<h2>Expect a duty from a commercial owner</h2>
+<p>In <em>Stewart v. 104 Wallace St., Inc.</em>, 87 N.J. 146 (1981), the Supreme Court held that
+commercial owners must keep the sidewalks abutting their property in reasonably good condition.
+In <em>Mirza v. Filmore Corp.</em>, 92 N.J. 390 (1983), the Court extended that duty to the
+"removal or reduction of the hazard of snow and ice."</p>
+<p>The duty reaches every commercial owner. In <em>Padilla v. Young Il An</em>, 257 N.J. 540
+(2024), decided June 13, 2024, the Court held that owners of vacant commercial lots are included.
+The State's model jury charge adds that when use is mixed, the predominant use decides.</p>
+<p>The test is what a reasonably prudent owner would do within a reasonable time after learning of
+the condition, or after they should have learned of it.</p>
+
+<h2>Do not expect the clearing to happen during the storm</h2>
+<p>In <em>Pareja v. Princeton International Properties</em>, 246 N.J. 546 (2021), decided June 10,
+2021, the Court adopted the "ongoing storm rule." Commercial owners "do not have a duty to remove
+the accumulation of snow and ice until the conclusion of the storm."</p>
+<p>The Court named two exceptions. The owner may be liable if its actions increased the risk. The
+owner may also be liable if the danger was pre-existing. A jury can still decide when the storm
+ended and whether the ice came from an earlier storm. Write down the weather and the time of your
+fall.</p>
+
+<h2>Know that a residential owner is generally off the hook</h2>
+<p>A homeowner has no duty to clear the public sidewalk in front of the house. The Court said in
+<em>Luchejko v. City of Hoboken</em>, 207 N.J. 191, 210 (2011), that residential homeowners "can
+safely rely on the fact that they will not be liable unless they create or exacerbate a dangerous
+sidewalk condition." Commercial owners, by contrast, are defined by "their use of the property
+and its capacity to generate income."</p>
+<p>Luchejko applied that rule to a 104-unit condominium complex. Size did not make it commercial.
+Use did. The model charge notes that leasing apartments has been treated as commercial use.</p>
+
+<h2>Look for what the owner made worse</h2>
+<p>The residential exception is narrow. The model charge says a residential owner who clears a
+walk and, through negligence, "adds a new element of danger" to the natural hazard can be liable.
+Water dumped on a walk that then freezes, or a shoveled pile that melts and refreezes across the
+path, is the kind of fact to preserve.</p>
+<p>Photograph the spot as soon as you can. Get the date, the time and the weather. Look for
+shoveled snow, a downspout or a hose.</p>
+
+<h2>Check whether the walkway is private</h2>
+<p>Condo and homeowner association walkways are different. In <em>Qian v. Toll Brothers Inc.</em>,
+223 N.J. 124 (2015), decided August 12, 2015, a woman fell on ice on a common-area sidewalk. The
+Court held the residential sidewalk immunity did not apply because the walkway was private, owned
+by the association, and covered by the association's by-laws and its statutory duty to maintain
+common areas. The Court also noted that no public easement ran over it.</p>
+<p>A private owner must make walkways reasonably safe and, to the extent reasonable, clear snow
+and ice that endangers expected visitors. If you fell inside a community, ask who owns the
+walkway. Then ask for the association's documents.</p>
+
+<h2>Do not count on the town's ordinance</h2>
+<p>Many towns order owners to shovel. That does not hand you a lawsuit. The model charge cites
+<em>Sewall v. Fox</em>, 98 N.J.L. 819 (E. &amp; A. 1923), for the rule that a snow ordinance does
+not create rights in favor of a private person. A residential owner who ignores it is still
+generally not liable to you for the natural ice. For a commercial owner, the charge says the
+ordinance may be one factor in whether the owner waited too long.</p>
+
+<h2>Act quickly after you fall</h2>
 <ul>
-<li>If you carry $35,000 and the other driver carries $35,000, that driver is not underinsured.
-You have no UIM claim, however badly you were hurt.</li>
-<li>If you carry $100,000 and the other driver carries $35,000, that driver is underinsured.</li>
+<li>Get medical care and keep the records.</li>
+<li>Photograph the surface, the surroundings and your shoes.</li>
+<li>Write down the exact address. Who owns and uses the property decides the case.</li>
+<li>Get names of witnesses.</li>
+<li>Do not give a recorded statement to an insurer.</li>
 </ul>
-<p>The test also requires that the at-fault driver's bodily injury limits "have been exhausted by
-payment of settlements or judgments." You collect from them first.</p>
-
-<h2>Do the subtraction before you celebrate</h2>
-<p>The statute also says your UIM limit "shall be reduced by the amount he has recovered" from the
-at-fault driver's liability coverage. Here is a made-up example, not a prediction:</p>
-<ul>
-<li>You carry $100,000 in UIM coverage.</li>
-<li>The other driver carries $35,000 and the insurer pays it.</li>
-<li>Your UIM coverage is $100,000 minus $35,000. That leaves <strong>$65,000</strong>.</li>
-</ul>
-<p>Your total from both policies tops out at $100,000, no matter what the jury says your harm
-was worth. The state's Department of Banking and Insurance puts it the same way: your claim
-cannot exceed the difference between your limit and the other driver's.</p>
-
-<h2>Raise your liability limit to raise your UIM limit</h2>
-<p>You cannot buy UIM coverage above your own liability coverage. The statute says UM/UIM limits
-"shall not exceed the insured's motor vehicle liability policy limits." Insurers must offer UM/UIM
-up to at least $250,000 per person and $500,000 per accident on a standard policy, but never
-higher than your liability limits.</p>
-<p>So the way to protect yourself is to raise the liability limit. That feels backwards. You are
-buying coverage that protects the other person. It also lifts the ceiling on the coverage that
-protects you.</p>
-
-<h2>Do not count on stacking</h2>
-<p>In some states you add the coverage on each car. Not here. N.J.S.A. 17:28-1.1(c) says UM/UIM
-coverage "shall not be increased by stacking" the limits of multiple vehicles on one policy, or
-the limits of multiple policies. If more than one policy applies, recovery cannot exceed the
-higher of the limits, and the policies share it in proportion. A second car does not double
-your coverage.</p>
-
-<h2>Tell your insurer before you settle</h2>
-<p>This is where valid claims die. The at-fault driver's insurer offers its limit. You are
-tempted to take it and move on. Do not accept until your own carrier has been told.</p>
-<p>The statute makes UIM coverage subject to policy terms on "unauthorized settlements" and
-subrogation, and the Supreme Court has enforced the point. In <em>Ferrante v. New Jersey
-Manufacturers Insurance Group</em> (N.J. Apr. 11, 2018), the driver sued the at-fault driver
-and never told his own carrier. He was never given a chance to step in. The Court held that
-because of the "complete absence of notice" over years of litigation, the carrier could refuse
-to pay UIM benefits.</p>
-<p>The rule is simple:</p>
-<ul>
-<li>Give your carrier written notice when you file suit against the at-fault driver.</li>
-<li>Give written notice of every settlement offer before you accept it.</li>
-<li>Give notice of any arbitration, high-low agreement or trial date.</li>
-</ul>
-<p>The carrier can then pay you the offered amount and take over your claim against the other
-driver, or let you settle. Either way, you keep your claim. That is why it matters who is
-handling this for you.</p>
-
-<h2>Check the pieces that change the claim</h2>
-<ul>
-<li><strong>Your lawsuit option.</strong> The statute ties the tort option you elected to
-non-economic loss in uninsured motorist claims. Ask how it applies to yours, and read our
-<a href="../nj-limited-vs-unlimited-right-to-sue/index.html">limited vs. unlimited guide</a>.</li>
-<li><strong>A business-owned car.</strong> If a company's policy covers the vehicle you were
-driving, an employee cannot receive less UM/UIM coverage than the named insured. Ask for the
-company's declarations page.</li>
-<li><strong>Property damage.</strong> UM/UIM property damage carries a $25,000 aggregate limit
-on plans issued or renewed on or after January 1, 2023, with the first $500 excluded.</li>
-<li><strong>Hit-and-run.</strong> A hit-and-run vehicle is treated as an uninsured vehicle, which
-makes this coverage the one that pays.</li>
-</ul>
-<p>Changes are pending in Trenton, including a bill that would make UM/UIM compulsory. It has
-only been introduced. Plan around the law as it stands today.</p>
-<p>At Starkman Firm you see the attorney, not a case manager. If an insurer has offered you its
-limit, call before you sign anything: Cherry Hill 856-424-7277 or Perth Amboy 732-324-2011.
-There is no fee unless we recover for you, and we work in English and Spanish.</p>
+<p>The general deadline is short. N.J.S.A. 2A:14-2 says an action for injury to the person "shall
+be commenced within two years next after the cause of any such action shall have accrued." A
+claim against a public entity runs on different, shorter rules, so call right away if a town owns
+the sidewalk.</p>
+<p>The classification of the property, and who controlled the walkway, decides these cases. We
+find out before we write a letter. At Starkman Firm you see the attorney, not a case manager.
+Call Cherry Hill 856-424-7277 or Perth Amboy 732-324-2011. There is no fee unless we recover for
+you, and we work in English and Spanish.</p>
 """
 
 ES_BODY = """
-<h2>Busque el número de motoristas con seguro insuficiente en su póliza</h2>
-<p>La mayoría sabe cuáles son sus límites de responsabilidad. Casi nadie conoce la línea de
-abajo: la <strong>cobertura para motoristas sin seguro o con seguro insuficiente</strong>, a
-menudo escrita "UM/UIM". Le paga cuando otra persona causa el choque y no puede cubrir lo que
-usted perdió. En una lesión grave, suele ser el cheque más grande disponible.</p>
-<p>Nueva Jersey fija un mínimo. Según la <strong>N.J.S.A. 17:28-1.1</strong>, una póliza estándar
-emitida o renovada a partir del 1 de enero de 2026 debe incluir al menos <strong>$35,000 por
-persona y $70,000 por accidente</strong> por lesiones corporales. La póliza básica está exceptuada
-de ese requisito. Ese mínimo es escaso. Muchas hospitalizaciones cuestan más.</p>
+<h2>Empiece por saber quién es dueño de la acera y cómo se usa</h2>
+<p>Nueva Jersey no pregunta solo si había hielo. Primero hace dos preguntas. ¿La propiedad es
+comercial o residencial? ¿La acera es pública o privada? Las respuestas deciden si alguien tenía
+el deber de limpiarla.</p>
 
-<h2>Sepa cuándo un conductor cuenta como asegurado de forma insuficiente</h2>
-<p>La ley da una prueba precisa. Un vehículo tiene seguro insuficiente cuando el total de los
-límites de responsabilidad disponibles del conductor culpable es "menor que los límites
-aplicables de cobertura para motoristas con seguro insuficiente" de <em>su</em> póliza. Se
-comparan límite contra límite. No se comparan sus daños contra la póliza del otro.</p>
-<p>De ahí se desprende:</p>
+<h2>Espere un deber de parte del dueño comercial</h2>
+<p>En <em>Stewart v. 104 Wallace St., Inc.</em>, 87 N.J. 146 (1981), la Corte Suprema resolvió
+que los dueños comerciales deben mantener en buen estado las aceras junto a su propiedad. En
+<em>Mirza v. Filmore Corp.</em>, 92 N.J. 390 (1983), la Corte extendió ese deber a "quitar o
+reducir el peligro de la nieve y el hielo".</p>
+<p>El deber alcanza a todo dueño comercial. En <em>Padilla v. Young Il An</em>, 257 N.J. 540
+(2024), decidido el 13 de junio de 2024, la Corte resolvió que los dueños de lotes comerciales
+vacíos también están incluidos. El modelo de instrucciones al jurado del estado agrega que, cuando
+el uso es mixto, decide el uso predominante.</p>
+<p>La prueba es lo que haría un dueño prudente dentro de un tiempo razonable después de enterarse
+de la condición, o de cuando debió enterarse.</p>
+
+<h2>No espere que limpien durante la tormenta</h2>
+<p>En <em>Pareja v. Princeton International Properties</em>, 246 N.J. 546 (2021), decidido el 10
+de junio de 2021, la Corte adoptó la "regla de la tormenta en curso". Los dueños comerciales "no
+tienen el deber de quitar la acumulación de nieve y hielo hasta que concluya la tormenta".</p>
+<p>La Corte nombró dos excepciones. El dueño puede ser responsable si sus acciones aumentaron el
+riesgo. También puede serlo si el peligro ya existía. Un jurado todavía puede decidir cuándo
+terminó la tormenta y si el hielo venía de una tormenta anterior. Anote el clima y la hora de su
+caída.</p>
+
+<h2>Sepa que el dueño residencial generalmente queda libre</h2>
+<p>Un dueño de casa no tiene el deber de limpiar la acera pública frente a su casa. En
+<em>Luchejko v. City of Hoboken</em>, 207 N.J. 191, 210 (2011), la Corte dijo que los dueños
+residenciales "pueden confiar en que no serán responsables a menos que creen o agraven una
+condición peligrosa en la acera". Los dueños comerciales, en cambio, se definen por "el uso de la
+propiedad y su capacidad de generar ingresos".</p>
+<p>Luchejko aplicó esa regla a un complejo de 104 condominios. El tamaño no lo hizo comercial. El
+uso, sí. El modelo de instrucciones señala que alquilar apartamentos se ha tratado como uso
+comercial.</p>
+
+<h2>Busque lo que el dueño empeoró</h2>
+<p>La excepción residencial es estrecha. El modelo de instrucciones dice que el dueño residencial
+que limpia la acera y, por negligencia, "agrega un nuevo elemento de peligro" al riesgo natural
+puede ser responsable. Agua derramada que luego se congela, o un montón de nieve que se derrite y
+vuelve a congelarse sobre el paso, es el tipo de hecho que debe conservar.</p>
+<p>Fotografíe el lugar lo antes posible. Anote la fecha, la hora y el clima. Busque nieve apilada,
+un bajante de agua o una manguera.</p>
+
+<h2>Verifique si la acera es privada</h2>
+<p>Las aceras de condominios y asociaciones de propietarios son distintas. En <em>Qian v. Toll
+Brothers Inc.</em>, 223 N.J. 124 (2015), decidido el 12 de agosto de 2015, una mujer se cayó sobre
+hielo en una acera de área común. La Corte resolvió que la inmunidad de la acera residencial no
+aplicaba porque la acera era privada, propiedad de la asociación, y estaba cubierta por los
+estatutos de la asociación y su deber legal de mantener las áreas comunes. La Corte también notó
+que no había una servidumbre pública sobre ella.</p>
+<p>Un dueño privado debe hacer seguras sus aceras y, en lo razonable, quitar la nieve y el hielo
+que ponen en peligro a los visitantes esperados. Si se cayó dentro de una comunidad, pregunte
+quién es dueño de la acera. Luego pida los documentos de la asociación.</p>
+
+<h2>No cuente con la ordenanza del municipio</h2>
+<p>Muchos municipios ordenan a los dueños palear. Eso no le da una demanda. El modelo de
+instrucciones cita <em>Sewall v. Fox</em>, 98 N.J.L. 819 (E. &amp; A. 1923), para la regla de que
+una ordenanza de nieve no crea derechos a favor de un particular. Un dueño residencial que la
+ignora generalmente no es responsable ante usted por el hielo natural. Para un dueño comercial, el
+modelo dice que la ordenanza puede ser un factor para decidir si esperó demasiado.</p>
+
+<h2>Actúe rápido después de la caída</h2>
 <ul>
-<li>Si usted tiene $35,000 y el otro conductor tiene $35,000, ese conductor no tiene seguro
-insuficiente. No hay reclamo UIM, por grave que haya sido su lesión.</li>
-<li>Si usted tiene $100,000 y el otro conductor tiene $35,000, sí lo tiene.</li>
+<li>Reciba atención médica y guarde los registros.</li>
+<li>Fotografíe la superficie, los alrededores y su calzado.</li>
+<li>Anote la dirección exacta. Quién es dueño de la propiedad y cómo la usa decide el caso.</li>
+<li>Consiga nombres de testigos.</li>
+<li>No dé una declaración grabada a una aseguradora.</li>
 </ul>
-<p>La prueba también exige que los límites de lesiones corporales del conductor culpable "se
-hayan agotado mediante el pago de acuerdos o sentencias". Primero cobra de él.</p>
-
-<h2>Haga la resta antes de celebrar</h2>
-<p>La ley dice además que su límite UIM "se reducirá por la cantidad que haya recuperado" de la
-cobertura de responsabilidad del conductor culpable. Un ejemplo inventado, no una predicción:</p>
-<ul>
-<li>Usted tiene $100,000 de cobertura UIM.</li>
-<li>El otro conductor tiene $35,000 y su aseguradora los paga.</li>
-<li>Su cobertura UIM es $100,000 menos $35,000. Quedan <strong>$65,000</strong>.</li>
-</ul>
-<p>Su total entre ambas pólizas llega a $100,000, sin importar lo que el jurado diga que valió su
-daño. El Departamento de Banca y Seguros del estado lo dice igual: su reclamo no puede exceder la
-diferencia entre su límite y el del otro conductor.</p>
-
-<h2>Suba su límite de responsabilidad para subir su límite UIM</h2>
-<p>No se puede comprar cobertura UIM por encima de la propia cobertura de responsabilidad. La ley
-dice que los límites UM/UIM "no excederán los límites de responsabilidad de la póliza del
-asegurado". Las aseguradoras deben ofrecer UM/UIM hasta al menos $250,000 por persona y $500,000
-por accidente en una póliza estándar, pero nunca por encima de sus límites de responsabilidad.</p>
-<p>Así que la forma de protegerse es subir el límite de responsabilidad. Parece al revés: compra
-una cobertura que protege a otra persona. Pero también sube el techo de la que lo protege a
-usted.</p>
-
-<h2>No cuente con sumar coberturas</h2>
-<p>En algunos estados se suma la cobertura de cada carro. Aquí no. La N.J.S.A. 17:28-1.1(c) dice
-que la cobertura UM/UIM "no se aumentará mediante la acumulación" de los límites de varios
-vehículos de una misma póliza ni de varias pólizas. Si aplica más de una póliza, la recuperación
-no puede exceder el mayor de los límites, y las pólizas la reparten en proporción. Un segundo
-carro no duplica su cobertura.</p>
-
-<h2>Avise a su aseguradora antes de llegar a un acuerdo</h2>
-<p>Aquí mueren reclamos válidos. La aseguradora del conductor culpable ofrece su límite. Tienta
-aceptarlo y seguir adelante. No acepte hasta que su propia aseguradora haya sido informada.</p>
-<p>La ley sujeta la cobertura UIM a los términos de la póliza sobre "acuerdos no autorizados" y
-subrogación, y la Corte Suprema lo ha aplicado. En <em>Ferrante v. New Jersey Manufacturers
-Insurance Group</em> (N.J., 11 de abril de 2018), el conductor demandó al culpable y nunca avisó a
-su propia aseguradora. Nunca se le dio la oportunidad de intervenir. La Corte resolvió que, por
-la "ausencia total de aviso" durante años de litigio, la aseguradora podía negarse a
-pagar los beneficios UIM.</p>
-<p>La regla es sencilla:</p>
-<ul>
-<li>Avise por escrito a su aseguradora cuando demande al conductor culpable.</li>
-<li>Avise por escrito de cada oferta de acuerdo antes de aceptarla.</li>
-<li>Avise de cualquier arbitraje, acuerdo alto-bajo o fecha de juicio.</li>
-</ul>
-<p>La aseguradora puede entonces pagarle la cantidad ofrecida y asumir su reclamo contra el otro
-conductor, o dejar que usted llegue al acuerdo. De cualquier forma, usted conserva su reclamo. Por
-eso importa quién lo maneja.</p>
-
-<h2>Revise lo que cambia el reclamo</h2>
-<ul>
-<li><strong>Su opción de demanda.</strong> La ley vincula la opción de demanda que
-usted eligió con la pérdida no económica en reclamos por motorista sin seguro. Pregunte cómo aplica al suyo y lea nuestra
-<a href="../derecho-limitado-o-ilimitado-a-demandar/index.html">guía de derecho limitado o
-ilimitado</a>.</li>
-<li><strong>Un carro de empresa.</strong> Si la póliza de una empresa cubre el vehículo que
-manejaba, un empleado no puede recibir menos cobertura UM/UIM que el asegurado nombrado. Pida la
-página de declaraciones de la empresa.</li>
-<li><strong>Daños a la propiedad.</strong> La cobertura UM/UIM de daños a la propiedad tiene un
-límite agregado de $25,000 en pólizas emitidas o renovadas a partir del 1 de enero de 2023, con
-los primeros $500 excluidos.</li>
-<li><strong>Fuga del conductor.</strong> Un vehículo que huye se trata como vehículo sin seguro,
-y esta cobertura es la que paga.</li>
-</ul>
-<p>Hay cambios pendientes en Trenton, incluido un proyecto que haría obligatoria la cobertura
-UM/UIM. Solo ha sido presentado. Planifique con la ley tal como está hoy.</p>
-<p>En Starkman Firm usted ve al abogado, no a un gestor de casos. Si una aseguradora le ofreció su
-límite, llame antes de firmar: Cherry Hill 856-424-7277 o Perth Amboy 732-324-2011. No hay
-honorarios a menos que recuperemos para usted, y atendemos en inglés y español.</p>
+<p>El plazo general es corto. La N.J.S.A. 2A:14-2 dice que una acción por lesión a la persona
+"deberá iniciarse dentro de los dos años siguientes a que haya surgido la causa de la acción". Un
+reclamo contra una entidad pública tiene reglas distintas y más cortas, así que llame de inmediato
+si la acera es del municipio.</p>
+<p>La clasificación de la propiedad, y quién controlaba la acera, decide estos casos. Lo averiguamos
+antes de escribir una carta. En Starkman Firm usted ve al abogado, no a un gestor de casos. Llame a
+Cherry Hill 856-424-7277 o a Perth Amboy 732-324-2011. No hay honorarios a menos que recuperemos
+para usted, y atendemos en inglés y español.</p>
 """
 
 EN_FAQ = [
-    ("What is underinsured motorist coverage in New Jersey?",
-     "It is coverage on your own policy that pays when the driver who injured you has liability "
-     "limits lower than your underinsured motorist limits. Under N.J.S.A. 17:28-1.1, a standard "
-     "policy issued or renewed on or after January 1, 2026 must include at least $35,000 per "
-     "person and $70,000 per accident."),
-    ("How does New Jersey decide whether the other driver is underinsured?",
-     "By comparing limits, not damages. A vehicle is underinsured when the at-fault driver's "
-     "total liability limits are less than the underinsured motorist limits on your policy, and "
-     "those liability limits have been exhausted by settlement or judgment. If both of you carry "
-     "$35,000, there is no underinsured claim."),
-    ("How much will my underinsured motorist coverage pay?",
-     "Your limit is reduced by what you recover from the at-fault driver's liability coverage. "
-     "With $100,000 in UIM coverage and $35,000 recovered from the other driver, $65,000 remains."),
-    ("Can I stack underinsured motorist coverage in New Jersey?",
-     "No. N.J.S.A. 17:28-1.1(c) says UM/UIM coverage is not increased by stacking the limits of "
-     "multiple vehicles on one policy or multiple policies. Your UM/UIM limit also cannot exceed "
-     "your own liability limits."),
-    ("Do I have to tell my insurer before I settle with the at-fault driver?",
-     "Yes. In Ferrante v. New Jersey Manufacturers Insurance Group (N.J. Apr. 11, 2018), the "
-     "Supreme Court held that a driver who gave his carrier no notice of the litigation or the "
-     "proceedings could be denied UIM benefits. Give written notice of the lawsuit and of every "
-     "settlement offer before you accept."),
+    ("Who has to clear snow and ice from a sidewalk in New Jersey?",
+     "It depends on use and control. Under Stewart v. 104 Wallace St., Inc., 87 N.J. 146 (1981), "
+     "and Mirza v. Filmore Corp., 92 N.J. 390 (1983), commercial owners must take reasonable care "
+     "to remove or reduce snow and ice on abutting public sidewalks. Residential owners generally "
+     "have no duty to clear a public sidewalk."),
+    ("Can I sue a homeowner if I slip on the ice in front of their house?",
+     "Generally not for natural ice. Under Luchejko v. City of Hoboken, 207 N.J. 191 (2011), a "
+     "residential owner is not liable unless the owner creates or exacerbates a dangerous "
+     "sidewalk condition."),
+    ("Does the owner have to clear the sidewalk while it is still snowing?",
+     "Usually not. In Pareja v. Princeton International Properties, 246 N.J. 546 (2021), the "
+     "Supreme Court held that commercial owners have no duty to remove snow and ice until the "
+     "storm ends, unless their actions increased the risk or the danger was pre-existing."),
+    ("Does a condo or homeowner association have the same immunity as a homeowner?",
+     "Not for its own private walkways. In Qian v. Toll Brothers Inc., 223 N.J. 124 (2015), the "
+     "Supreme Court held that the residential sidewalk immunity did not apply to a private "
+     "sidewalk owned by a common-interest community."),
+    ("How long do I have to sue after a fall on ice in New Jersey?",
+     "N.J.S.A. 2A:14-2 requires an action for injury to the person to be commenced within two "
+     "years after the cause of action accrues. Claims against public entities follow different "
+     "rules, so call promptly."),
 ]
 
 ES_FAQ = [
-    ("¿Qué es la cobertura para motoristas con seguro insuficiente en Nueva Jersey?",
-     "Es la cobertura de su propia póliza que paga cuando el conductor que lo lesionó tiene "
-     "límites de responsabilidad menores que sus límites UIM. Según la N.J.S.A. 17:28-1.1, una "
-     "póliza estándar emitida o renovada a partir del 1 de enero de 2026 debe incluir al menos "
-     "$35,000 por persona y $70,000 por accidente."),
-    ("¿Cómo decide Nueva Jersey si el otro conductor tiene seguro insuficiente?",
-     "Comparando límites, no daños. Un vehículo tiene seguro insuficiente cuando el total de "
-     "límites de responsabilidad del conductor culpable es menor que los límites UIM de su póliza, "
-     "y esos límites se agotaron por acuerdo o sentencia. Si ambos tienen $35,000, no hay reclamo "
-     "UIM."),
-    ("¿Cuánto pagará mi cobertura UIM?",
-     "Su límite se reduce por lo que recupere de la cobertura de responsabilidad del conductor "
-     "culpable. Con $100,000 de cobertura UIM y $35,000 recuperados del otro conductor, quedan "
-     "$65,000."),
-    ("¿Puedo sumar la cobertura UIM de varios carros en Nueva Jersey?",
-     "No. La N.J.S.A. 17:28-1.1(c) dice que la cobertura UM/UIM no se aumenta sumando los límites "
-     "de varios vehículos de una póliza ni de varias pólizas. Su límite UM/UIM tampoco puede "
-     "exceder sus propios límites de responsabilidad."),
-    ("¿Debo avisar a mi aseguradora antes de llegar a un acuerdo con el conductor culpable?",
-     "Sí. En Ferrante v. New Jersey Manufacturers Insurance Group (N.J., 11 de abril de 2018), la "
-     "Corte Suprema resolvió que un conductor que no dio aviso a su aseguradora del litigio ni de "
-     "los procedimientos podía perder los beneficios UIM. Avise por escrito de la demanda y de "
-     "cada oferta antes de aceptarla."),
+    ("¿Quién tiene que quitar la nieve y el hielo de una acera en Nueva Jersey?",
+     "Depende del uso y del control. Según Stewart v. 104 Wallace St., Inc., 87 N.J. 146 (1981), y "
+     "Mirza v. Filmore Corp., 92 N.J. 390 (1983), los dueños comerciales deben tener cuidado "
+     "razonable para quitar o reducir la nieve y el hielo en las aceras públicas contiguas. Los "
+     "dueños residenciales generalmente no tienen el deber de limpiar una acera pública."),
+    ("¿Puedo demandar a un dueño de casa si me resbalo en el hielo frente a su casa?",
+     "Generalmente no por el hielo natural. Según Luchejko v. City of Hoboken, 207 N.J. 191 "
+     "(2011), un dueño residencial no es responsable a menos que cree o agrave una condición "
+     "peligrosa en la acera."),
+    ("¿Tiene el dueño que limpiar la acera mientras todavía nieva?",
+     "Por lo general no. En Pareja v. Princeton International Properties, 246 N.J. 546 (2021), la "
+     "Corte Suprema resolvió que los dueños comerciales no tienen el deber de quitar la nieve y el "
+     "hielo hasta que termine la tormenta, salvo que sus acciones aumenten el riesgo o el peligro "
+     "ya existiera."),
+    ("¿Tiene un condominio o asociación de propietarios la misma inmunidad que un dueño de casa?",
+     "No para sus propias aceras privadas. En Qian v. Toll Brothers Inc., 223 N.J. 124 (2015), la "
+     "Corte Suprema resolvió que la inmunidad de la acera residencial no aplicaba a una acera "
+     "privada de una comunidad de interés común."),
+    ("¿Cuánto tiempo tengo para demandar después de una caída en el hielo en Nueva Jersey?",
+     "La N.J.S.A. 2A:14-2 exige iniciar la acción por lesión a la persona dentro de los dos años "
+     "siguientes a que surja la causa de la acción. Los reclamos contra entidades públicas siguen "
+     "reglas distintas, así que llame pronto."),
 ]
 
 EN_DISCLAIMER = ("This article is general information about New Jersey law, not legal advice, and "
