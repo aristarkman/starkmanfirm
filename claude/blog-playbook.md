@@ -79,6 +79,7 @@ with the "not legal advice" disclaimer.
 | 4 | 2026-10-01 | `construction-injury-comp-and-third-party-claim-nj` | Construction injuries: comp vs. the third-party claim |
 | 5 | 2026-10-15 | `slip-and-fall-notice-nj` | Slip and fall: proving the owner had notice |
 | 6 | 2026-11-01 | `underinsured-motorist-coverage-nj` | Underinsured motorist coverage: the limit-vs-limit test, the offset, no stacking, notice before settling |
+| 7 | 2026-12-02 | `snow-ice-sidewalk-liability-nj` | Snow and ice on a sidewalk: commercial vs. residential, ongoing storm rule, private HOA walkways, ordinances |
 
 **Shelved:** a 2026-09-01 retaliation post (`fired-for-filing-workers-comp-nj`) was written
 and verified, then shelved at Ari's direction. `copy_2026-09-01.py` is retained. Do not
@@ -102,19 +103,43 @@ publish it unasked.
 5. The workers' comp lien on your injury settlement: what N.J.S.A. 34:15-40 really leaves
    you — a numbers post working a sample recovery through subsections (b), (c) and (e),
    including the $750 cap and the 33 1/3% reduction. "Workers comp lien" is high-intent
-6. **Snow and ice on a New Jersey sidewalk: whose job was it?** The 10-15 post states the
-   *Stewart* / *Luchejko* commercial-vs-residential line in two sentences but does not work
-   it — lease-shifting between landlord and tenant, the condo and co-op cases, the "created
-   or exacerbated" exception for residential owners, and municipal snow ordinances that
-   impose a duty to the town but not to you. Strongly seasonal; schedule for December
-   or January
-7. Hit-and-run and phantom vehicles in NJ: what the uninsured motorist claim requires —
+6. Hit-and-run and phantom vehicles in NJ: what the uninsured motorist claim requires —
    follow-up to the 2026-11-01 UIM post; verify the physical-contact and proof rules from
    the policy language and published opinions before writing
+7. The recorded statement: what to say, and not say, when the other driver's insurer calls —
+   verify any NJ rule on recorded statements and claims handling from DOBI or NJ regulations
+   before writing
 
 **Dropped:** NJ permanency awards / the schedule of disabilities — the 2026-09-15 post
 already covers the 600-week math and the scheduled members. The authorized treating
 physician — covered by the 2026-08-31 doctor post; revisit only from the IME angle (item 4).
+
+## Facts verified 2026-12-02 (re-verify before reuse)
+
+Source for most of these: **NJ Model Civil Jury Charge 5.20B** (rev. 01/2025),
+njcourts.gov/sites/default/files/charges/5.20B.pdf. Reporter cites below come from the charge's
+footnotes; syllabi on njcourts.gov confirmed names and dates.
+
+- ***Pareja v. Princeton Int'l Properties*, 246 N.J. 546 (2021)**, decided June 10, 2021 —
+  ongoing storm rule: commercial owners "do not have a duty to remove the accumulation of snow and
+  ice until the conclusion of the storm"; exceptions if the owner's conduct increases the risk or
+  the danger is pre-existing.
+- ***Padilla v. Young Il An*, 257 N.J. 540 (2024)**, decided June 13, 2024 — vacant commercial
+  lots are covered by the *Stewart* duty.
+- ***Mirza v. Filmore Corp.*, 92 N.J. 390, 400 (1983)** — duty includes "removal or reduction of
+  the hazard of snow and ice."
+- ***Qian v. Toll Bros. Inc.*, 223 N.J. 124 (2015)**, decided Aug. 12, 2015 (A-95-13) — HOA
+  common-area sidewalk is private; *Luchejko* immunity does not apply; no public easement.
+- ***Luchejko*, 207 N.J. 191, 210 (2011)** — quotes in the 12-02 post taken from the model charge,
+  **not** the opinion (njcourts.gov URL 404, Justia 403 this run). Fetch the opinion next time.
+- Residential owner who clears and "adds a new element of danger" is liable (Charge 5.20B §B.2.a).
+  *Sewall v. Fox*, 98 N.J.L. 819 (E. & A. 1923): ordinance creates no private right.
+- **N.J.S.A. 2A:14-2** — two years; quoted in *Eutsey v. Dargenio* (App. Div. A-2401-17, njcourts.gov).
+- ⚠️ **Unconfirmed, left out:** N.J.S.A. 40:65-12 text (only FindLaw reached; the charge prints
+  "40:64-12", apparently a typo); the "12 hours of daylight" ordinance deadline; landlord/tenant
+  lease-shifting; condo-owner (unit) immunity under N.J.S.A. 2A:62A-13 (named in *Qian* syllabus only).
+- Tooling note: `curl` is bot-blocked by njcourts.gov; WebFetch saves PDFs to disk, and
+  `pypdf` (pip --target a temp dir) extracts the text.
 
 ## Facts verified 2026-11-01 (re-verify before reuse)
 
