@@ -79,6 +79,7 @@ with the "not legal advice" disclaimer.
 | 4 | 2026-10-01 | `construction-injury-comp-and-third-party-claim-nj` | Construction injuries: comp vs. the third-party claim |
 | 5 | 2026-10-15 | `slip-and-fall-notice-nj` | Slip and fall: proving the owner had notice |
 | 6 | 2026-11-01 | `underinsured-motorist-coverage-nj` | Underinsured motorist coverage: the limit-vs-limit test, the offset, no stacking, notice before settling |
+| 7 | 2026-12-16 | `snow-and-ice-sidewalk-liability-nj` | Snow and ice on a NJ sidewalk: commercial vs. residential, *Luchejko*, ordinances, the ongoing storm rule |
 
 **Shelved:** a 2026-09-01 retaliation post (`fired-for-filing-workers-comp-nj`) was written
 and verified, then shelved at Ari's direction. `copy_2026-09-01.py` is retained. Do not
@@ -102,19 +103,23 @@ publish it unasked.
 5. The workers' comp lien on your injury settlement: what N.J.S.A. 34:15-40 really leaves
    you — a numbers post working a sample recovery through subsections (b), (c) and (e),
    including the $750 cap and the 33 1/3% reduction. "Workers comp lien" is high-intent
-6. **Snow and ice on a New Jersey sidewalk: whose job was it?** The 10-15 post states the
-   *Stewart* / *Luchejko* commercial-vs-residential line in two sentences but does not work
-   it — lease-shifting between landlord and tenant, the condo and co-op cases, the "created
-   or exacerbated" exception for residential owners, and municipal snow ordinances that
-   impose a duty to the town but not to you. Strongly seasonal; schedule for December
-   or January
-7. Hit-and-run and phantom vehicles in NJ: what the uninsured motorist claim requires —
+6. Hit-and-run and phantom vehicles in NJ: what the uninsured motorist claim requires —
    follow-up to the 2026-11-01 UIM post; verify the physical-contact and proof rules from
    the policy language and published opinions before writing
+7. Landlord vs. tenant snow duty and lease-shifting in NJ — *not* covered in the 2026-12-16 post because no primary source was verified; research N.J. opinions first
 
 **Dropped:** NJ permanency awards / the schedule of disabilities — the 2026-09-15 post
 already covers the 600-week math and the scheduled members. The authorized treating
 physician — covered by the 2026-08-31 doctor post; revisit only from the IME angle (item 4).
+
+## Facts verified 2026-12-16 (re-verify before reuse)
+
+- ***Stewart v. 104 Wallace St., Inc.*, 87 N.J. 146 (1981)** — commercial owners "responsible for maintaining in reasonably good condition the sidewalks abutting their property" (as quoted in *Pareja*, official opinion at njcourts.gov A-4-20).
+- ***Luchejko v. City of Hoboken*, 207 N.J. 191 (2011)**, decided July 27, 2011 — cite and pin 211 (liability not extended to residential owners) confirmed from *Pareja*. 104-unit condo is residential; predominant use "has the capacity to generate income," no actual profit needed; residential owners not liable "unless they create or exacerbate a dangerous sidewalk condition"; municipal ordinances "do not create a tort duty, as a matter of law" (enforceable by the municipality); property manager, as agent, owed no independent duty. Quotes read via a Findlaw copy through a fetch summary (Justia returned 403).
+- ***Pareja v. Princeton International Properties***, NJ Supreme Court, A-4-20, decided **Feb. 1, 2021** — adopts the **ongoing storm rule** for commercial owners; duty only in unusual circumstances: (1) owner's conduct increased the risk, (2) pre-existing hazard before the storm; rule does not stop a jury hearing when the storm ended or whether ice was from a prior storm; Princeton ordinance §28-16 gave 24 hours after precipitation ended; Appellate Division had reversed summary judgment for the owner; the Supreme Court reversed the Appellate Division. **Reporter cite not confirmed** (cited by name/court/date). The opinion PDF was text-extracted by hand, so wording is approximate.
+- **Two-year personal injury limit** — NJ Courts FAQ (njcourts.gov/faq/what-statute-limitations-claim-my-case); the FAQ cites N.J.S.A. 2A:14-1 et seq. only, so the post gives no section number.
+- **Not re-verified this run:** N.J.S.A. 59:8-8 90-day notice (post says only "much shorter"), 59:4-7 weather immunity (not used), *McDaid v. Aztec West Condo. Ass'n*, 234 N.J. 130 (2018) (secondary source only; not used), *Qian v. Toll Bros.*, 223 N.J. 124 (2015) (cite seen in *Pareja*; not used).
+- Tooling note: njcourts.gov blocks curl (Incapsula); WebFetch returns PDFs as binary. Justia returns 403 to WebFetch.
 
 ## Facts verified 2026-11-01 (re-verify before reuse)
 
