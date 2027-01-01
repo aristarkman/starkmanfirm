@@ -79,6 +79,7 @@ with the "not legal advice" disclaimer.
 | 4 | 2026-10-01 | `construction-injury-comp-and-third-party-claim-nj` | Construction injuries: comp vs. the third-party claim |
 | 5 | 2026-10-15 | `slip-and-fall-notice-nj` | Slip and fall: proving the owner had notice |
 | 6 | 2026-11-01 | `underinsured-motorist-coverage-nj` | Underinsured motorist coverage: the limit-vs-limit test, the offset, no stacking, notice before settling |
+| 7 | 2027-01-01 | `snow-ice-sidewalk-liability-nj` | Snow and ice on a sidewalk: commercial vs. residential, ongoing-storm rule, private HOA walks |
 
 **Shelved:** a 2026-09-01 retaliation post (`fired-for-filing-workers-comp-nj`) was written
 and verified, then shelved at Ari's direction. `copy_2026-09-01.py` is retained. Do not
@@ -102,19 +103,45 @@ publish it unasked.
 5. The workers' comp lien on your injury settlement: what N.J.S.A. 34:15-40 really leaves
    you — a numbers post working a sample recovery through subsections (b), (c) and (e),
    including the $750 cap and the 33 1/3% reduction. "Workers comp lien" is high-intent
-6. **Snow and ice on a New Jersey sidewalk: whose job was it?** The 10-15 post states the
-   *Stewart* / *Luchejko* commercial-vs-residential line in two sentences but does not work
-   it — lease-shifting between landlord and tenant, the condo and co-op cases, the "created
-   or exacerbated" exception for residential owners, and municipal snow ordinances that
-   impose a duty to the town but not to you. Strongly seasonal; schedule for December
-   or January
-7. Hit-and-run and phantom vehicles in NJ: what the uninsured motorist claim requires —
+6. Hit-and-run and phantom vehicles in NJ: what the uninsured motorist claim requires —
    follow-up to the 2026-11-01 UIM post; verify the physical-contact and proof rules from
    the policy language and published opinions before writing
+
+7. Landlord and tenant snow duty: who shovels when the lease says the tenant does — follow-up
+   to the 2027-01-01 snow post, which did not cover lease-shifting. Find and verify a published
+   opinion on lease clauses and the tort duty before writing
 
 **Dropped:** NJ permanency awards / the schedule of disabilities — the 2026-09-15 post
 already covers the 600-week math and the scheduled members. The authorized treating
 physician — covered by the 2026-08-31 doctor post; revisit only from the IME angle (item 4).
+
+## Facts verified 2027-01-01 (re-verify before reuse)
+
+Most cites below are read from the court's syllabus or from Model Civil Jury Charge 5.20B
+(njcourts.gov), not from full opinion text. Reporter cites come from the charge and the *Qian* syllabus.
+
+- **Stewart v. 104 Wallace St., Inc., 87 N.J. 146 (1981)** — commercial owners responsible for
+  abutting sidewalks in reasonably good condition. **Mirza v. Filmore Corp., 92 N.J. 390, 400
+  (1983)** — includes "removal or reduction of the hazard of snow and ice."
+- **Padilla v. An, 257 N.J. 540 (2024)**, A-43-22, decided **June 13, 2024** — all commercial
+  owners, including owners of vacant commercial lots, owe the sidewalk duty; overrules *Abraham v.
+  Gupta* to the extent inconsistent. (Dissent, Solomon, J.: cites N.J.S.A. 40:65-14.)
+- **Pareja v. Princeton Int'l Props., 246 N.J. 546 (2021)**, A-4-20, decided **June 10, 2021** —
+  ongoing storm rule; two exceptions (owner's conduct increases the risk; pre-existing danger).
+- **Luchejko v. City of Hoboken, 207 N.J. 191 (2011)** (decided July 27, 2011 per FindLaw) —
+  condo residential; test is capacity to generate income; liable only if owner creates or
+  exacerbates. **Qian v. Toll Bros. Inc., 223 N.J. 124 (2015)**, A-95-13, decided **Aug. 12, 2015** —
+  private HOA sidewalk, no *Luchejko* immunity.
+- **Model Charge 5.20B** — residential owner "not required to clear or keep the sidewalk free from
+  the natural accumulation of ice and snow"; liable if adds "a new element of danger." Predominant
+  use governs mixed use. *Liptak v. Frank*, 206 N.J. Super. 336 (App. Div. 1985), cited for no duty
+  under ordinance (characterized by the charge only). The charge prints *Brown v. St. Venantius*
+  as "(1998)" — it is 111 N.J. 325, a 1988 cite; not used.
+- **N.J.S.A. 59:8-8** — quoted in App. Div. A-1272-23: "not later than the [ninetieth] day after
+  accrual." **N.J.S.A. 2A:14-2** — two years, read in P.L. 2019, c.120, not the codified text.
+- **Not verified, not used:** landlord/tenant lease-shifting, condo/co-op cases beyond *Luchejko*
+  and *Qian*, and any municipal snow ordinance. Justia and CourtListener returned 403 to WebFetch
+  this run; PDFs must be decoded locally.
 
 ## Facts verified 2026-11-01 (re-verify before reuse)
 
